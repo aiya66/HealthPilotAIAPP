@@ -1,0 +1,11 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/transparent" />
+    <item>
+        <inset
+            android:drawable="@drawable/logo_eco_loop"
+            android:insetBottom="10dp"
+            android:insetLeft="10dp"
+            android:insetRight="10dp"
+            android:insetTop="10dp" />
+    </item>
+</layer-list>
